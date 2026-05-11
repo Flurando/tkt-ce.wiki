@@ -1,4 +1,6 @@
-本指南仅涵盖当前项目需要的技术及学习建议，具体开发事项以项目的HACKING和CONTRIBUTING文件（如果有的话）为准。
+仅涵盖当前项目需要的技术及学习建议，具体开发事项以项目的HACKING和CONTRIBUTING文件（如果有的话）为准。
+
+当然，你可以在线查看[[https://github.com/Flurando/tkt-ce/wiki/%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97][本指南]]
 
 * 方向
 ** 美术
