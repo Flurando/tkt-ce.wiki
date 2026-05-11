@@ -14,7 +14,7 @@
 ** 代码
 1. 会用git，熟悉GitHub平台。
   
-  git只要会add, branch, commit, config, diff, log, merge, pull, push, remote, status, switch这几个子命令的常见用法即可。
+  git只要会add, branch, commit, config, clone, diff, log, merge, pull, push, remote, status, switch这几个子命令的常见用法即可。
   
   GitHub没帐号的注册个帐号，自行解决网络问题，到时候自然就会了。 
 2. 能看懂英文，编写love2d下的lua脚本。
