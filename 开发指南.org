@@ -1,9 +1,21 @@
+#+TITLE: 技术指南
+#+AUTHOR: 繠䴧
+#+LATEX_COMPILER: xelatex
+#+LATEX_CLASS: article
+#+LATEX_CLASS_OPTIONS: [a4paper,12pt]
+#+LATEX_HEADER: \usepackage[margin=0.7in]{geometry}
+#+LATEX_HEADER: \usepackage{xeCJK}
+#+LATEX_HEADER: \usepackage{fontspec}
+#+LATEX_HEADER: \setCJKmainfont{WenQuanYi Zen Hei}
+#+OPTIONS: \n:nil toc:nil num:nil date:nil
+
 仅涵盖当前项目需要的技术及学习建议，具体开发事项以项目的HACKING和CONTRIBUTING文件（如果有的话）为准。
 
 当然，你可以在线查看[[https://github.com/Flurando/tkt-ce/wiki/%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97][本指南]]
 
 * 方向
 ** 美术
+
 需要用电子绘画的形式（Pixel画的技术在游戏本体将不会涉及）绘制图片资源。
 
 最好熟悉制作tileset，理论上会PS就能做tileset，但部分游戏引擎有额外可配置的地方，如附一份描述里面各个部分多大的json文件。
@@ -11,7 +23,9 @@
 电子绘画需要数位板，预算够推荐wacom，在家里画买大号的触屏显示，想带着走买小巧的有纸张触感。
 
 软件方面建议Krita，免费，在本项目这里够用。
+
 ** 代码
+
 1. 会用git，熟悉GitHub平台。
   
   git只要会add, branch, commit, config, clone, diff, log, merge, pull, push, remote, status, switch这几个子命令的常见用法即可。
