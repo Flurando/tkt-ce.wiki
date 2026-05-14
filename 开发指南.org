@@ -31,7 +31,7 @@
   git只要会add, branch, commit, config, clone, diff, log, merge, pull, push, remote, status, switch这几个子命令的常见用法即可。
   
   GitHub没帐号的注册个帐号，自行解决网络问题，到时候自然就会了。 作为特例，GitHub的使用原则上是必学项。
-2. 能看懂英文，编写love2d下的lua脚本。
+2. 能看懂英文，编写love2d下的lua脚本或者godot下的gdscript。
 3. 网站页面编写、维护
   
   最终以静态网页形式呈现，允许用SSG，但全过程只能用自由开源的代码。
